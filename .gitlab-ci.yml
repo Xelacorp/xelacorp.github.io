@@ -1,0 +1,11 @@
+# Publica la carpeta public/ como web en https://xela-corp.gitlab.io
+pages:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - echo "Publicando la web de XELA Corp"
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
