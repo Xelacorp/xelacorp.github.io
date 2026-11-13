@@ -38,3 +38,5 @@ th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom
 th { color: var(--suave); font-weight: 600; }
 .tabla { overflow-x: auto; }
 footer { margin-top: 48px; color: var(--suave); font-size: .9rem; text-align: center; }
+.idioma { text-align: right; margin: 0 0 8px; font-size: .9rem; }
+.idioma a { text-decoration: none; padding: 4px 10px; border: 1px solid var(--borde); border-radius: 10px; background: var(--panel); color: var(--texto); }
