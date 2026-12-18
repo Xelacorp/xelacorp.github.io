@@ -10,6 +10,16 @@ Web de Strike The Stars publicada con GitLab Pages en **https://xela-corp.gitlab
 | Condiciones de uso | https://xela-corp.gitlab.io/condiciones.html | Panel de Unity (Terms) |
 | app-ads.txt | https://xela-corp.gitlab.io/app-ads.txt | AdMob lo busca solo en la web de la ficha de la tienda |
 
+## Tyranny Idle: Lost Hope
+
+| Página | Español | Inglés |
+|---|---|---|
+| Inicio y ayuda | https://xela-corp.gitlab.io/tyranny-idle/index.html | https://xela-corp.gitlab.io/en/tyranny-idle/index.html |
+| Política de privacidad | https://xela-corp.gitlab.io/tyranny-idle/privacidad.html | https://xela-corp.gitlab.io/en/tyranny-idle/privacy.html |
+| Condiciones de uso | https://xela-corp.gitlab.io/tyranny-idle/condiciones.html | https://xela-corp.gitlab.io/en/tyranny-idle/terms.html |
+
+Se usan en App Store Connect (soporte, marketing y privacidad). `public/tyranny-idle/img/portada.jpg` es provisional.
+
 ## Publicar
 1. En GitLab, dentro del grupo `xela-corp`, crear un proyecto **en blanco** llamado exactamente `xela-corp.gitlab.io`, público, sin README.
 2. Subir esta carpeta a ese proyecto (rama `main`).
