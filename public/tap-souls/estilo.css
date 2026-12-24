@@ -1,0 +1,11 @@
+/* Tap Souls HD: cueva, brasa y verde del frasco. Se carga después de ../estilo.css. */
+:root {
+  --fondo: #0e0a0e; --panel: #1a1318; --borde: #5a3418; --texto: #ece4e8; --suave: #ada3ad;
+  --oro: #ffd98f; --cian: #5fe08a; --ambar: #ff9d57;
+}
+body { background: radial-gradient(900px 500px at 50% -10%, rgba(196, 84, 22, .28), transparent 70%), var(--fondo); }
+.frasco { display: block; width: 192px; height: 192px; margin: 24px auto 16px; border-radius: 42px; }
+.marca { font-size: clamp(32px, 7vw, 48px); line-height: 1.1; text-align: center; }
+.entrada { text-align: center; font-size: 1.15rem; max-width: 36em; margin: 0 auto 16px; }
+.estado { text-align: center; color: var(--ambar); margin: 0 0 24px; }
+nav.enlaces a, .caja { border-radius: 2px; }
